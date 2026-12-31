@@ -243,7 +243,7 @@ a { color: inherit; }
 .c-tool { color: var(--copper); font-family: var(--mono); font-size: 12px; white-space: nowrap; }
 .c-ind { width: 27%; font-weight: 500; }
 .c-val { font-family: var(--serif); font-size: 16px; font-weight: 600; white-space: nowrap; }
-.c-unit { color: var(--muted); font-size: 12px; }
+.c-unit { color: var(--muted); font-size: 12px; white-space: nowrap; }
 .c-period { color: var(--muted); white-space: nowrap; }
 .c-src { white-space: nowrap; }
 .c-src a { display: inline-flex; align-items: center; gap: 5px; min-height: 24px; padding: 2px 0; color: var(--forest-700); text-decoration: none; }
